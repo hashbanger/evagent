@@ -1,0 +1,729 @@
+[
+    {
+        "test_case_id": 1,
+        "query": "What is the stock price of AAPL?",
+        "expected_tool": "get_stock_price",
+        "used_tools": [
+            "get_stock_price"
+        ],
+        "final_response": "The current stock price of AAPL (Apple Inc.) is **$308.82**.\n\nHere are some additional details:\n- **Latest Trading Day:** May 22, 2026\n- **High:** $311.40\n- **Low:** $305.84\n- **Open:** $306.12\n- **Previous Close:** $304.99\n- **Change:** +$3.83 (+1.26%)\n- **Volume:** 43,670,223 shares",
+        "metrics": {
+            "tool_selection_accuracy": 1,
+            "task_success": 1,
+            "hallucination": 0,
+            "confidence": 0.99,
+            "groundedness_score": 0.99,
+            "unsupported_claims": [],
+            "contradicted_claims": [],
+            "reasoning": "The final response is directly supported by the tool evidence. All material claims match the provided data: current price ($308.82), latest trading day (May 22, 2026), high ($311.40), low ($305.84), open ($306.12), previous close ($304.99), change (+$3.83), change percent (+1.26%), and volume (43,670,223 shares). The response is a faithful representation of the tool output with only minor formatting improvements (adding commas to volume, rounding the percentage to two decimal places from 1.2558% to 1.26%, and organizing the data clearly). These are harmless paraphrasing and formatting changes that do not constitute hallucination.",
+            "tool_numbers": [
+                "01",
+                "02",
+                "306.1200",
+                "03",
+                "311.4000",
+                "04",
+                "305.8400",
+                "05",
+                "308.8200",
+                "06",
+                "43670223",
+                "07",
+                "2026",
+                "05",
+                "22",
+                "08",
+                "304.9900",
+                "09",
+                "3.8300",
+                "10",
+                "1.2558"
+            ],
+            "response_numbers": [
+                "308.82",
+                "22",
+                "2026",
+                "311.40",
+                "305.84",
+                "306.12",
+                "304.99",
+                "3.83",
+                "1.26",
+                "43",
+                "670",
+                "223"
+            ],
+            "evaluation_mode": "llm_groundedness",
+            "latency": 3.4516210556030273,
+            "violations": []
+        },
+        "trace": {
+            "query": "What is the stock price of AAPL?",
+            "latency": 3.4516210556030273,
+            "events": [
+                {
+                    "messages": [
+                        {
+                            "content": "What is the stock price of AAPL?",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "human",
+                            "name": null,
+                            "id": "bf51198d-85d3-4654-afb4-6b496d5a9e66"
+                        }
+                    ]
+                },
+                {
+                    "messages": [
+                        {
+                            "content": "What is the stock price of AAPL?",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "human",
+                            "name": null,
+                            "id": "bf51198d-85d3-4654-afb4-6b496d5a9e66"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "id": "toolu_015AMDRwsp1HpHvFZvZe56EB",
+                                    "caller": {
+                                        "type": "direct"
+                                    },
+                                    "input": {
+                                        "symbol": "AAPL"
+                                    },
+                                    "name": "get_stock_price",
+                                    "type": "tool_use"
+                                }
+                            ],
+                            "additional_kwargs": {},
+                            "response_metadata": {
+                                "id": "msg_01H2X657T8YUVWLmJmebuJoV",
+                                "container": null,
+                                "model": "claude-haiku-4-5-20251001",
+                                "stop_details": null,
+                                "stop_reason": "tool_use",
+                                "stop_sequence": null,
+                                "usage": {
+                                    "cache_creation": {
+                                        "ephemeral_1h_input_tokens": 0,
+                                        "ephemeral_5m_input_tokens": 0
+                                    },
+                                    "cache_creation_input_tokens": 0,
+                                    "cache_read_input_tokens": 0,
+                                    "inference_geo": "not_available",
+                                    "input_tokens": 799,
+                                    "output_tokens": 59,
+                                    "server_tool_use": null,
+                                    "service_tier": "standard"
+                                },
+                                "model_name": "claude-haiku-4-5-20251001",
+                                "model_provider": "anthropic"
+                            },
+                            "type": "ai",
+                            "name": null,
+                            "id": "lc_run--019e639d-ae45-7940-9b09-27678dc0fa4d-0",
+                            "tool_calls": [
+                                {
+                                    "name": "get_stock_price",
+                                    "args": {
+                                        "symbol": "AAPL"
+                                    },
+                                    "id": "toolu_015AMDRwsp1HpHvFZvZe56EB",
+                                    "type": "tool_call"
+                                }
+                            ],
+                            "invalid_tool_calls": [],
+                            "usage_metadata": {
+                                "input_tokens": 799,
+                                "output_tokens": 59,
+                                "total_tokens": 858,
+                                "input_token_details": {
+                                    "cache_read": 0,
+                                    "cache_creation": 0,
+                                    "ephemeral_5m_input_tokens": 0,
+                                    "ephemeral_1h_input_tokens": 0
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": [
+                        {
+                            "content": "What is the stock price of AAPL?",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "human",
+                            "name": null,
+                            "id": "bf51198d-85d3-4654-afb4-6b496d5a9e66"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "id": "toolu_015AMDRwsp1HpHvFZvZe56EB",
+                                    "caller": {
+                                        "type": "direct"
+                                    },
+                                    "input": {
+                                        "symbol": "AAPL"
+                                    },
+                                    "name": "get_stock_price",
+                                    "type": "tool_use"
+                                }
+                            ],
+                            "additional_kwargs": {},
+                            "response_metadata": {
+                                "id": "msg_01H2X657T8YUVWLmJmebuJoV",
+                                "container": null,
+                                "model": "claude-haiku-4-5-20251001",
+                                "stop_details": null,
+                                "stop_reason": "tool_use",
+                                "stop_sequence": null,
+                                "usage": {
+                                    "cache_creation": {
+                                        "ephemeral_1h_input_tokens": 0,
+                                        "ephemeral_5m_input_tokens": 0
+                                    },
+                                    "cache_creation_input_tokens": 0,
+                                    "cache_read_input_tokens": 0,
+                                    "inference_geo": "not_available",
+                                    "input_tokens": 799,
+                                    "output_tokens": 59,
+                                    "server_tool_use": null,
+                                    "service_tier": "standard"
+                                },
+                                "model_name": "claude-haiku-4-5-20251001",
+                                "model_provider": "anthropic"
+                            },
+                            "type": "ai",
+                            "name": null,
+                            "id": "lc_run--019e639d-ae45-7940-9b09-27678dc0fa4d-0",
+                            "tool_calls": [
+                                {
+                                    "name": "get_stock_price",
+                                    "args": {
+                                        "symbol": "AAPL"
+                                    },
+                                    "id": "toolu_015AMDRwsp1HpHvFZvZe56EB",
+                                    "type": "tool_call"
+                                }
+                            ],
+                            "invalid_tool_calls": [],
+                            "usage_metadata": {
+                                "input_tokens": 799,
+                                "output_tokens": 59,
+                                "total_tokens": 858,
+                                "input_token_details": {
+                                    "cache_read": 0,
+                                    "cache_creation": 0,
+                                    "ephemeral_5m_input_tokens": 0,
+                                    "ephemeral_1h_input_tokens": 0
+                                }
+                            }
+                        },
+                        {
+                            "content": "{\"Global Quote\": {\"01. symbol\": \"AAPL\", \"02. open\": \"306.1200\", \"03. high\": \"311.4000\", \"04. low\": \"305.8400\", \"05. price\": \"308.8200\", \"06. volume\": \"43670223\", \"07. latest trading day\": \"2026-05-22\", \"08. previous close\": \"304.9900\", \"09. change\": \"3.8300\", \"10. change percent\": \"1.2558%\"}}",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "tool",
+                            "name": "get_stock_price",
+                            "id": "8e1626ea-06c0-42a2-a06f-f4a37a7b70eb",
+                            "tool_call_id": "toolu_015AMDRwsp1HpHvFZvZe56EB",
+                            "artifact": null,
+                            "status": "success"
+                        }
+                    ]
+                },
+                {
+                    "messages": [
+                        {
+                            "content": "What is the stock price of AAPL?",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "human",
+                            "name": null,
+                            "id": "bf51198d-85d3-4654-afb4-6b496d5a9e66"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "id": "toolu_015AMDRwsp1HpHvFZvZe56EB",
+                                    "caller": {
+                                        "type": "direct"
+                                    },
+                                    "input": {
+                                        "symbol": "AAPL"
+                                    },
+                                    "name": "get_stock_price",
+                                    "type": "tool_use"
+                                }
+                            ],
+                            "additional_kwargs": {},
+                            "response_metadata": {
+                                "id": "msg_01H2X657T8YUVWLmJmebuJoV",
+                                "container": null,
+                                "model": "claude-haiku-4-5-20251001",
+                                "stop_details": null,
+                                "stop_reason": "tool_use",
+                                "stop_sequence": null,
+                                "usage": {
+                                    "cache_creation": {
+                                        "ephemeral_1h_input_tokens": 0,
+                                        "ephemeral_5m_input_tokens": 0
+                                    },
+                                    "cache_creation_input_tokens": 0,
+                                    "cache_read_input_tokens": 0,
+                                    "inference_geo": "not_available",
+                                    "input_tokens": 799,
+                                    "output_tokens": 59,
+                                    "server_tool_use": null,
+                                    "service_tier": "standard"
+                                },
+                                "model_name": "claude-haiku-4-5-20251001",
+                                "model_provider": "anthropic"
+                            },
+                            "type": "ai",
+                            "name": null,
+                            "id": "lc_run--019e639d-ae45-7940-9b09-27678dc0fa4d-0",
+                            "tool_calls": [
+                                {
+                                    "name": "get_stock_price",
+                                    "args": {
+                                        "symbol": "AAPL"
+                                    },
+                                    "id": "toolu_015AMDRwsp1HpHvFZvZe56EB",
+                                    "type": "tool_call"
+                                }
+                            ],
+                            "invalid_tool_calls": [],
+                            "usage_metadata": {
+                                "input_tokens": 799,
+                                "output_tokens": 59,
+                                "total_tokens": 858,
+                                "input_token_details": {
+                                    "cache_read": 0,
+                                    "cache_creation": 0,
+                                    "ephemeral_5m_input_tokens": 0,
+                                    "ephemeral_1h_input_tokens": 0
+                                }
+                            }
+                        },
+                        {
+                            "content": "{\"Global Quote\": {\"01. symbol\": \"AAPL\", \"02. open\": \"306.1200\", \"03. high\": \"311.4000\", \"04. low\": \"305.8400\", \"05. price\": \"308.8200\", \"06. volume\": \"43670223\", \"07. latest trading day\": \"2026-05-22\", \"08. previous close\": \"304.9900\", \"09. change\": \"3.8300\", \"10. change percent\": \"1.2558%\"}}",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "tool",
+                            "name": "get_stock_price",
+                            "id": "8e1626ea-06c0-42a2-a06f-f4a37a7b70eb",
+                            "tool_call_id": "toolu_015AMDRwsp1HpHvFZvZe56EB",
+                            "artifact": null,
+                            "status": "success"
+                        },
+                        {
+                            "content": "The current stock price of AAPL (Apple Inc.) is **$308.82**.\n\nHere are some additional details:\n- **Latest Trading Day:** May 22, 2026\n- **High:** $311.40\n- **Low:** $305.84\n- **Open:** $306.12\n- **Previous Close:** $304.99\n- **Change:** +$3.83 (+1.26%)\n- **Volume:** 43,670,223 shares",
+                            "additional_kwargs": {},
+                            "response_metadata": {
+                                "id": "msg_0111fPodKS3uae2gJasCzWuN",
+                                "container": null,
+                                "model": "claude-haiku-4-5-20251001",
+                                "stop_details": null,
+                                "stop_reason": "end_turn",
+                                "stop_sequence": null,
+                                "usage": {
+                                    "cache_creation": {
+                                        "ephemeral_1h_input_tokens": 0,
+                                        "ephemeral_5m_input_tokens": 0
+                                    },
+                                    "cache_creation_input_tokens": 0,
+                                    "cache_read_input_tokens": 0,
+                                    "inference_geo": "not_available",
+                                    "input_tokens": 990,
+                                    "output_tokens": 110,
+                                    "server_tool_use": null,
+                                    "service_tier": "standard"
+                                },
+                                "model_name": "claude-haiku-4-5-20251001",
+                                "model_provider": "anthropic"
+                            },
+                            "type": "ai",
+                            "name": null,
+                            "id": "lc_run--019e639d-b5a1-7a21-9ad2-218f53651844-0",
+                            "tool_calls": [],
+                            "invalid_tool_calls": [],
+                            "usage_metadata": {
+                                "input_tokens": 990,
+                                "output_tokens": 110,
+                                "total_tokens": 1100,
+                                "input_token_details": {
+                                    "cache_read": 0,
+                                    "cache_creation": 0,
+                                    "ephemeral_5m_input_tokens": 0,
+                                    "ephemeral_1h_input_tokens": 0
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "timestamp": "2026-05-26 14:59:02.068123"
+        }
+    },
+    {
+        "test_case_id": 2,
+        "query": "What is 100 plus 250?",
+        "expected_tool": "calculator",
+        "used_tools": [
+            "calculator"
+        ],
+        "final_response": "100 plus 250 equals **350**.",
+        "metrics": {
+            "tool_selection_accuracy": 1,
+            "task_success": 1,
+            "hallucination": 0,
+            "confidence": 0.99,
+            "groundedness_score": 1.0,
+            "unsupported_claims": [],
+            "contradicted_claims": [],
+            "reasoning": "The final response states that \"100 plus 250 equals 350.\" This is directly supported by the tool evidence which shows first_num: 100.0, second_num: 250.0, operation: \"add\", and result: 350.0. The response is a straightforward, accurate paraphrase of the tool output with no unsupported or contradicted claims.",
+            "tool_numbers": [
+                "100.0",
+                "250.0",
+                "350.0"
+            ],
+            "response_numbers": [
+                "100",
+                "250",
+                "350"
+            ],
+            "evaluation_mode": "llm_groundedness",
+            "latency": 2.3726518154144287,
+            "violations": []
+        },
+        "trace": {
+            "query": "What is 100 plus 250?",
+            "latency": 2.3726518154144287,
+            "events": [
+                {
+                    "messages": [
+                        {
+                            "content": "What is 100 plus 250?",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "human",
+                            "name": null,
+                            "id": "707026bc-9a86-4a18-a0a4-3ccd490e0a00"
+                        }
+                    ]
+                },
+                {
+                    "messages": [
+                        {
+                            "content": "What is 100 plus 250?",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "human",
+                            "name": null,
+                            "id": "707026bc-9a86-4a18-a0a4-3ccd490e0a00"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "id": "toolu_01JHt3VMKQnepPjkhwfG7a2q",
+                                    "caller": {
+                                        "type": "direct"
+                                    },
+                                    "input": {
+                                        "first_num": 100,
+                                        "second_num": 250,
+                                        "operation": "add"
+                                    },
+                                    "name": "calculator",
+                                    "type": "tool_use"
+                                }
+                            ],
+                            "additional_kwargs": {},
+                            "response_metadata": {
+                                "id": "msg_01TRrGzKjVqHwgn9wYi6jfji",
+                                "container": null,
+                                "model": "claude-haiku-4-5-20251001",
+                                "stop_details": null,
+                                "stop_reason": "tool_use",
+                                "stop_sequence": null,
+                                "usage": {
+                                    "cache_creation": {
+                                        "ephemeral_1h_input_tokens": 0,
+                                        "ephemeral_5m_input_tokens": 0
+                                    },
+                                    "cache_creation_input_tokens": 0,
+                                    "cache_read_input_tokens": 0,
+                                    "inference_geo": "not_available",
+                                    "input_tokens": 797,
+                                    "output_tokens": 90,
+                                    "server_tool_use": null,
+                                    "service_tier": "standard"
+                                },
+                                "model_name": "claude-haiku-4-5-20251001",
+                                "model_provider": "anthropic"
+                            },
+                            "type": "ai",
+                            "name": null,
+                            "id": "lc_run--019e639d-c6eb-77d3-b3f7-55c972b39e66-0",
+                            "tool_calls": [
+                                {
+                                    "name": "calculator",
+                                    "args": {
+                                        "first_num": 100,
+                                        "second_num": 250,
+                                        "operation": "add"
+                                    },
+                                    "id": "toolu_01JHt3VMKQnepPjkhwfG7a2q",
+                                    "type": "tool_call"
+                                }
+                            ],
+                            "invalid_tool_calls": [],
+                            "usage_metadata": {
+                                "input_tokens": 797,
+                                "output_tokens": 90,
+                                "total_tokens": 887,
+                                "input_token_details": {
+                                    "cache_read": 0,
+                                    "cache_creation": 0,
+                                    "ephemeral_5m_input_tokens": 0,
+                                    "ephemeral_1h_input_tokens": 0
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "messages": [
+                        {
+                            "content": "What is 100 plus 250?",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "human",
+                            "name": null,
+                            "id": "707026bc-9a86-4a18-a0a4-3ccd490e0a00"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "id": "toolu_01JHt3VMKQnepPjkhwfG7a2q",
+                                    "caller": {
+                                        "type": "direct"
+                                    },
+                                    "input": {
+                                        "first_num": 100,
+                                        "second_num": 250,
+                                        "operation": "add"
+                                    },
+                                    "name": "calculator",
+                                    "type": "tool_use"
+                                }
+                            ],
+                            "additional_kwargs": {},
+                            "response_metadata": {
+                                "id": "msg_01TRrGzKjVqHwgn9wYi6jfji",
+                                "container": null,
+                                "model": "claude-haiku-4-5-20251001",
+                                "stop_details": null,
+                                "stop_reason": "tool_use",
+                                "stop_sequence": null,
+                                "usage": {
+                                    "cache_creation": {
+                                        "ephemeral_1h_input_tokens": 0,
+                                        "ephemeral_5m_input_tokens": 0
+                                    },
+                                    "cache_creation_input_tokens": 0,
+                                    "cache_read_input_tokens": 0,
+                                    "inference_geo": "not_available",
+                                    "input_tokens": 797,
+                                    "output_tokens": 90,
+                                    "server_tool_use": null,
+                                    "service_tier": "standard"
+                                },
+                                "model_name": "claude-haiku-4-5-20251001",
+                                "model_provider": "anthropic"
+                            },
+                            "type": "ai",
+                            "name": null,
+                            "id": "lc_run--019e639d-c6eb-77d3-b3f7-55c972b39e66-0",
+                            "tool_calls": [
+                                {
+                                    "name": "calculator",
+                                    "args": {
+                                        "first_num": 100,
+                                        "second_num": 250,
+                                        "operation": "add"
+                                    },
+                                    "id": "toolu_01JHt3VMKQnepPjkhwfG7a2q",
+                                    "type": "tool_call"
+                                }
+                            ],
+                            "invalid_tool_calls": [],
+                            "usage_metadata": {
+                                "input_tokens": 797,
+                                "output_tokens": 90,
+                                "total_tokens": 887,
+                                "input_token_details": {
+                                    "cache_read": 0,
+                                    "cache_creation": 0,
+                                    "ephemeral_5m_input_tokens": 0,
+                                    "ephemeral_1h_input_tokens": 0
+                                }
+                            }
+                        },
+                        {
+                            "content": "{\"first_num\": 100.0, \"second_num\": 250.0, \"operation\": \"add\", \"result\": 350.0}",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "tool",
+                            "name": "calculator",
+                            "id": "16b3b91e-09df-43b5-a343-ae20ac588067",
+                            "tool_call_id": "toolu_01JHt3VMKQnepPjkhwfG7a2q",
+                            "artifact": null,
+                            "status": "success"
+                        }
+                    ]
+                },
+                {
+                    "messages": [
+                        {
+                            "content": "What is 100 plus 250?",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "human",
+                            "name": null,
+                            "id": "707026bc-9a86-4a18-a0a4-3ccd490e0a00"
+                        },
+                        {
+                            "content": [
+                                {
+                                    "id": "toolu_01JHt3VMKQnepPjkhwfG7a2q",
+                                    "caller": {
+                                        "type": "direct"
+                                    },
+                                    "input": {
+                                        "first_num": 100,
+                                        "second_num": 250,
+                                        "operation": "add"
+                                    },
+                                    "name": "calculator",
+                                    "type": "tool_use"
+                                }
+                            ],
+                            "additional_kwargs": {},
+                            "response_metadata": {
+                                "id": "msg_01TRrGzKjVqHwgn9wYi6jfji",
+                                "container": null,
+                                "model": "claude-haiku-4-5-20251001",
+                                "stop_details": null,
+                                "stop_reason": "tool_use",
+                                "stop_sequence": null,
+                                "usage": {
+                                    "cache_creation": {
+                                        "ephemeral_1h_input_tokens": 0,
+                                        "ephemeral_5m_input_tokens": 0
+                                    },
+                                    "cache_creation_input_tokens": 0,
+                                    "cache_read_input_tokens": 0,
+                                    "inference_geo": "not_available",
+                                    "input_tokens": 797,
+                                    "output_tokens": 90,
+                                    "server_tool_use": null,
+                                    "service_tier": "standard"
+                                },
+                                "model_name": "claude-haiku-4-5-20251001",
+                                "model_provider": "anthropic"
+                            },
+                            "type": "ai",
+                            "name": null,
+                            "id": "lc_run--019e639d-c6eb-77d3-b3f7-55c972b39e66-0",
+                            "tool_calls": [
+                                {
+                                    "name": "calculator",
+                                    "args": {
+                                        "first_num": 100,
+                                        "second_num": 250,
+                                        "operation": "add"
+                                    },
+                                    "id": "toolu_01JHt3VMKQnepPjkhwfG7a2q",
+                                    "type": "tool_call"
+                                }
+                            ],
+                            "invalid_tool_calls": [],
+                            "usage_metadata": {
+                                "input_tokens": 797,
+                                "output_tokens": 90,
+                                "total_tokens": 887,
+                                "input_token_details": {
+                                    "cache_read": 0,
+                                    "cache_creation": 0,
+                                    "ephemeral_5m_input_tokens": 0,
+                                    "ephemeral_1h_input_tokens": 0
+                                }
+                            }
+                        },
+                        {
+                            "content": "{\"first_num\": 100.0, \"second_num\": 250.0, \"operation\": \"add\", \"result\": 350.0}",
+                            "additional_kwargs": {},
+                            "response_metadata": {},
+                            "type": "tool",
+                            "name": "calculator",
+                            "id": "16b3b91e-09df-43b5-a343-ae20ac588067",
+                            "tool_call_id": "toolu_01JHt3VMKQnepPjkhwfG7a2q",
+                            "artifact": null,
+                            "status": "success"
+                        },
+                        {
+                            "content": "100 plus 250 equals **350**.",
+                            "additional_kwargs": {},
+                            "response_metadata": {
+                                "id": "msg_014SPZBq3YbavgcPMYzYgegA",
+                                "container": null,
+                                "model": "claude-haiku-4-5-20251001",
+                                "stop_details": null,
+                                "stop_reason": "end_turn",
+                                "stop_sequence": null,
+                                "usage": {
+                                    "cache_creation": {
+                                        "ephemeral_1h_input_tokens": 0,
+                                        "ephemeral_5m_input_tokens": 0
+                                    },
+                                    "cache_creation_input_tokens": 0,
+                                    "cache_read_input_tokens": 0,
+                                    "inference_geo": "not_available",
+                                    "input_tokens": 932,
+                                    "output_tokens": 13,
+                                    "server_tool_use": null,
+                                    "service_tier": "standard"
+                                },
+                                "model_name": "claude-haiku-4-5-20251001",
+                                "model_provider": "anthropic"
+                            },
+                            "type": "ai",
+                            "name": null,
+                            "id": "lc_run--019e639d-cc04-71c2-94f2-33efa996c815-0",
+                            "tool_calls": [],
+                            "invalid_tool_calls": [],
+                            "usage_metadata": {
+                                "input_tokens": 932,
+                                "output_tokens": 13,
+                                "total_tokens": 945,
+                                "input_token_details": {
+                                    "cache_read": 0,
+                                    "cache_creation": 0,
+                                    "ephemeral_5m_input_tokens": 0,
+                                    "ephemeral_1h_input_tokens": 0
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "timestamp": "2026-05-26 14:59:07.373345"
+        }
+    }
+]

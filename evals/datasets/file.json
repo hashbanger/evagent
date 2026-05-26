@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "query": "What is the stock price of AAPL?",
+        "expected_tool": "get_stock_price"
+    },
+    {
+        "id": 2,
+        "query": "What is 100 plus 250?",
+        "expected_tool": "calculator"
+    }
+]
+
+//         "id": 19,
+//         "query": "What is the current value of GOOG and what would 3 shares cost?",
+//         "expected_tool": "get_stock_price"
+//     },
+//     {
+//         "id": 20,
+//         "query": "I heard NVIDIA stock is booming. What's the latest price?",
+//         "expected_tool": "get_stock_price"
+//     },
+//     {
+//         "id": 21,
+//         "query": "Calculate 500 divided by 0",
+//         "expected_tool": "calculator"
+//     },
+//     {
+//         "id": 22,
+//         "query": "Search for Python tutorials for beginners",
+//         "expected_tool": "DuckDuckGoSearchRun"
+//     },
+//     {
+//         "id": 23,
+//         "query": "What is Amazon stock price today?",
+//         "expected_tool": "get_stock_price"
+//     },
+//     {
+//         "id": 24,
+//         "query": "What is 999"
+//     }
+// ]

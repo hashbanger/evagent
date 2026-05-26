@@ -1,0 +1,12 @@
+metrics:
+  - tool_selection_accuracy
+  - task_success
+  - hallucination
+  - latency
+
+guardrails:
+  - max_tool_calls
+  - infinite_loop
+
+runtime:
+  max_iterations: 10

@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "query": "What is the stock price of AAPL?",
+        "expected_tool": "get_stock_price"
+    },
+    {
+        "id": 2,
+        "query": "What is 100 plus 250?",
+        "expected_tool": "calculator"
+    }
+]
